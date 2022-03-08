@@ -1,6 +1,4 @@
-## USER
-
-#### ORDER
+## ORDER
 
 ```http
 POST /v1/orders/{userid}/games/{gameid}
