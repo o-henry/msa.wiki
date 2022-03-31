@@ -2,6 +2,11 @@
 API 우선 설계
 </samp>
 
+<hr />
+
+```
+IPC 선택
+```
 
 ## ORDER
 
