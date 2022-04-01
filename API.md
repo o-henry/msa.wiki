@@ -16,7 +16,7 @@ IPC 선택
 ## ORDER
 
 ```http
-POST /v1/orders/{userid}/games/{gameid}
+GET /v1/orders/{userid}
 ```
 
 <samp>
@@ -24,7 +24,7 @@ Request
 </samp>
 
 ```js
-http://localhost:3333/orders/henry/games/lol
+http://localhost:3333/orders/henry
 ```
 
 <samp>
